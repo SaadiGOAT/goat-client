@@ -21,9 +21,18 @@ The included JSON manifests describe dependencies; build does not download them.
 Profile repair can obtain verified files from their respective upstream hosts,
 only after the launcher asks for confirmation.
 
-## Ownership
+## Copyright and licensing
 
-The proposed open-source license applies only to original GOAT launcher source
-in this release. Minecraft, Fabric, and identified mods retain their respective
-owners and terms; no binaries or textures from those projects are distributed here.
+Copyright © 2026 GOAT Client contributors. This project is maintained at [SaadiGOAT/goat-client](https://github.com/SaadiGOAT/goat-client).
 
+The original launcher source is available under the [MIT License](LICENSE). If you redistribute the code or a substantial portion of it, keep the copyright and license notices.
+
+## Branding and third-party materials
+
+Please label forks and unofficial builds clearly and do not present them as releases from the GOAT Client maintainers. The source-code license is not permission to claim endorsement or rights in the names and logos of other projects.
+
+Minecraft, Microsoft, Fabric, and the listed mods belong to their respective owners and have their own terms. The repository contains dependency metadata, not Minecraft or mod binaries, logos, or textures from those projects.
+
+## Official downloads
+
+This repository currently publishes source code only. There is no signed desktop download here yet. Do not assume a file distributed elsewhere is an official GOAT build.
