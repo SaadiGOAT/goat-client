@@ -1,0 +1,10 @@
+/out/
+/profiles/
+/.vs/
+*.user
+*.exe
+*.jar
+*.pfx
+*.local
+.env
+.env.*
